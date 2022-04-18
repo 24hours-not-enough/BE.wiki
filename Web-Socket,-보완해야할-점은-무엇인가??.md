@@ -10,9 +10,9 @@ HTTP는 Request/response기반의 Stateless protocol이다. 서버와 클라이�
 - Stateful protocol이기 때문에 클라이언트와 한 번 연결이 되면 계속 같은 라인을 사용해서 통신하기 때문에 HTTP 사용시 필요없이 발생되는 HTTP와 TCP연결 트래픽을 피할 수 있다.
 - Web Socket은 HTTP와 같은 포트(80)을 사용하기에 기업용 어플리케이션에 적용할 때 방화벽은 재설정 하지 않아도 되는 장점이 있다.
 
-# 작동 원
+# 작동 원리
 ![다운로드](https://user-images.githubusercontent.com/66665210/163780077-b11dd6f5-4513-4e95-af68-a8016a555543.png)
-리
+
 
 
 # 문제점
